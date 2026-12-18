@@ -8,11 +8,11 @@
   <!-- LAYER 2: PERCORSI PEDONALI -->
   <g id="layer-percorsi">
     <!-- Percorso orizzontale principale -->
-    <rect x="50" y="270" width="700" height="60" fill="#d1d5db" rx="4" />
+    <rect id="percorso-orizzontale" x="50" y="270" width="700" height="60" fill="#d1d5db" rx="4" />
     <!-- Percorso verticale sinistro -->
-    <rect x="180" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
+    <rect id="percorso-ovest" x="180" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
     <!-- Percorso verticale destro -->
-    <rect x="570" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
+    <rect id="percorso-est" x="570" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
   </g>
 
   <!-- LAYER 3: EDIFICI DEL CAMPUS -->
@@ -52,6 +52,20 @@
       <rect x="330" y="330" width="140" height="100" fill="#0d9488" rx="6" />
       <text x="400" y="380" class="label">Biblioteca</text>
     </g>
+  </g>
+
+  <!-- LAYER SNODI STRADALI E DI ACCESSO -->
+  <g id="layer-snodi">
+    <!-- Snodi di accesso ortogonali agli edifici -->
+    <circle id="snodo-uffici" cx="205" cy="150" r="4" fill="#dc2626" />
+    <circle id="snodo-aule" cx="205" cy="450" r="4" fill="#dc2626" />
+    <circle id="snodo-mensa" cx="310" cy="300" r="4" fill="#dc2626" />
+    <circle id="snodo-biblioteca" cx="400" cy="300" r="4" fill="#dc2626" />
+    <circle id="snodo-laboratori" cx="595" cy="150" r="4" fill="#dc2626" />
+    <circle id="snodo-palestra" cx="595" cy="450" r="4" fill="#dc2626" />
+    <!-- Snodi situati agli incroci stradali principali -->
+    <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
+    <circle id="snodo-incrocio-est" cx="595" cy="300" r="4" fill="#0284c7" />
   </g>
 
 </svg>
